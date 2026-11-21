@@ -44,9 +44,8 @@
 #   ROBOT_LAB_RUBY_LLM__PROVIDER=claude_code
 #   ROBOT_LAB_RUBY_LLM__MODEL=sonnet-5.5
 #
-# The model is picked up from this configuration when a robot is built. The
-# provider is not: robot_lab 0.6 only applies a provider passed to the robot
-# itself, so name it there too, e.g.
+# The model and provider are picked up from this configuration when a robot
+# is built without its own. A robot can still name either one itself, e.g.
 #
 #   RobotLab.build(name: "support", provider: :claude_code, model: "sonnet-5.5")
 #

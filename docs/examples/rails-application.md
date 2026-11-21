@@ -91,7 +91,7 @@ production:
     max_retries: 5
 ```
 
-The configured `model` is used by every robot built without a `model:` of its own. The configured `provider` is not applied yet: robot_lab 0.6 only uses a provider passed to the robot itself, so the robot below names it in `RobotLab.build`.
+The configured `model` is used by every robot built without a `model:` of its own. Likewise, the configured `provider` is used by every robot built without a `provider:` (robot_lab 0.6.2 and later); a `provider:` passed to `RobotLab.build`, as the robot below does, takes precedence.
 
 ### Environment Variables
 

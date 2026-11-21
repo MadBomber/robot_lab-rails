@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+### Changed
+
+- **Requires robot_lab 0.6.2 or newer.** robot_lab 0.6.2 applies the configured `ruby_llm.provider` to robots built without `provider:`, so `config.robot_lab.default_provider` now takes effect. The install generator's initializer and the docs no longer tell you to repeat the provider in every `RobotLab.build`.
+
 ### Fixed
 
 - **`RobotLab::Job` is now defined** (an alias of `RobotLab::RailsIntegration::Job`). Generated jobs and the documented snippets referenced a constant that did not exist and raised `NameError`.

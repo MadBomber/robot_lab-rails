@@ -101,7 +101,7 @@ production:
     max_retries: 5
 ```
 
-The configured `model` is used by every robot that is built without a `model:` of its own. The configured `provider` is not applied yet: robot_lab 0.6 only uses a provider passed to the robot itself, so name it in `RobotLab.build` as the examples in this guide do (`provider: :claude_code`).
+The configured `model` is used by every robot that is built without a `model:` of its own. Likewise, the configured `provider` is used by every robot built without a `provider:` (robot_lab 0.6.2 and later). Precedence is the `RobotLab.build` argument, then the template's front matter, then this configuration. When none of them names a provider, RubyLLM infers it from the model.
 
 ### Environment Variables
 
