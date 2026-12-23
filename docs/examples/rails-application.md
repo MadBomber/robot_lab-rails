@@ -32,7 +32,7 @@ With the LM Studio gem loaded, a robot can run on a local model by naming the pr
 RobotLab.build(
   name: "local_bot",
   provider: :lms,
-  model: "qwen/qwen3.8-27b",
+  model: "qwen4-35b-a3b-mlx",
   system_prompt: "You are a helpful assistant."
 )
 ```
