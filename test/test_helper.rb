@@ -45,6 +45,7 @@ require "robot_lab/rails_integration/turbo_stream_callbacks"
 require "robot_lab/rails_integration/job"
 
 require 'minitest/autorun'
+require 'minitest/mock'
 require 'minitest/reporters'
 
 # rubocop:disable Style/FileOpen, Style/GlobalStdStream, Layout/LineLength
