@@ -2,6 +2,7 @@
 
 ### Changed
 
+- Requires `robot_lab` 0.6.3 or newer (adds the `RobotLab::Delegate` tool and binds each tool in a robot's `local_tools` to that robot on every run).
 - **Requires robot_lab 0.6.2 or newer.** robot_lab 0.6.2 applies the configured `ruby_llm.provider` to robots built without `provider:`, so `config.robot_lab.default_provider` now takes effect. The install generator's initializer and the docs no longer tell you to repeat the provider in every `RobotLab.build`.
 
 ### Fixed
