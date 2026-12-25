@@ -13,6 +13,7 @@ group :development, :test do
   gem "minitest-reporters"
   gem "rake",     "~> 13.0"
   gem "reek"
+  gem "ruby_llm", "~> 2.2.3" # 2.3.0's own claude_code provider does not work on macOS yet (crmne/ruby_llm#2115)
   gem "rubocop"
 end
 
